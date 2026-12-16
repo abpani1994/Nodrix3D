@@ -7,6 +7,8 @@ apps. An AI agent such as Claude Code or Codex can model with you while you watc
 
 Version 0.1, for Windows. Free and open source.
 
+![Nodrix with a low-poly desk scene in Material Preview: the Budget card shows 2.0k triangles and a 91.5 KB GLB, and MCP is on](docs/images/nodrix.png)
+
 ## Why Nodrix
 
 Nodrix is not trying to be a do-everything 3D suite. It focuses on making simple models quickly
