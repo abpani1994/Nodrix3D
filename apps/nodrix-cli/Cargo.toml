@@ -1,0 +1,13 @@
+[package]
+name = "nodrix-cli"
+description = "Console front end for Nodrix's command line (runs nodrix.exe and passes its output through)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "nodrix-cli"
+path = "src/main.rs"
+
+[dependencies]

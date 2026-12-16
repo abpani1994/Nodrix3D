@@ -1,0 +1,52 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/nodrix-core",
+    "crates/nodrix-memory",
+    "crates/nodrix-topology",
+    "crates/nodrix-geometry",
+    "crates/nodrix-operations",
+    "crates/nodrix-scene",
+    "crates/nodrix-io",
+    "crates/nodrix-renderer",
+    "apps/nodrix-desktop",
+    "apps/nodrix-bench",
+    "apps/nodrix-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/abpani1994/Nodrix3D"
+
+[workspace.dependencies]
+nodrix-core = { path = "crates/nodrix-core" }
+nodrix-memory = { path = "crates/nodrix-memory" }
+nodrix-topology = { path = "crates/nodrix-topology" }
+nodrix-geometry = { path = "crates/nodrix-geometry" }
+nodrix-operations = { path = "crates/nodrix-operations" }
+nodrix-scene = { path = "crates/nodrix-scene" }
+nodrix-io = { path = "crates/nodrix-io" }
+nodrix-renderer = { path = "crates/nodrix-renderer" }
+
+glam = { version = "0.34", features = ["bytemuck"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+thiserror = "2"
+lz4_flex = "0.14"
+crc32fast = "1.5"
+memory-stats = "1.2"
+eframe = { version = "0.38", default-features = false, features = ["wgpu", "default_fonts", "accesskit"] }
+rfd = "0.18"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = "symbols"

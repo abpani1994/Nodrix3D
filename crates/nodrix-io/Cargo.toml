@@ -1,0 +1,15 @@
+[package]
+name = "nodrix-io"
+description = "Nodrix file IO: OBJ import/export and the chunked binary .nodrix project format."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-geometry = { workspace = true }
+nodrix-scene = { workspace = true }
+thiserror = { workspace = true }
+lz4_flex = { workspace = true }
+crc32fast = { workspace = true }

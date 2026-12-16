@@ -1,0 +1,12 @@
+[package]
+name = "nodrix-geometry"
+description = "Nodrix geometry kernel: meshes, attributes, transactional edits, primitives, triangulation."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-topology = { workspace = true }
+thiserror = { workspace = true }

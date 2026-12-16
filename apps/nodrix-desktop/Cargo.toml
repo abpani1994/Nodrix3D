@@ -1,0 +1,27 @@
+[package]
+name = "nodrix-desktop"
+description = "Nodrix desktop polygon modeller."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "nodrix"
+path = "src/main.rs"
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-memory = { workspace = true }
+nodrix-geometry = { workspace = true }
+nodrix-operations = { workspace = true }
+nodrix-scene = { workspace = true }
+nodrix-io = { workspace = true }
+nodrix-renderer = { workspace = true }
+eframe = { workspace = true }
+rfd = { workspace = true }
+image = { workspace = true }
+# JSON for the MCP server and `info --json`.
+serde_json = "1"
+# Window handle for the Windows title-bar fix (same version eframe uses).
+raw-window-handle = "0.6"

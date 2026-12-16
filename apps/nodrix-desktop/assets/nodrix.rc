@@ -1,0 +1,31 @@
+// Windows resources for nodrix.exe: icon and version info.
+// NODRIX_VER (e.g. 0,1,0,0) and NODRIX_VER_STR are passed in by build.rs.
+#include <winver.h>
+
+1 ICON "nodrix.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION NODRIX_VER
+PRODUCTVERSION NODRIX_VER
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Nodrix"
+      VALUE "FileDescription", "Nodrix modeller"
+      VALUE "FileVersion", NODRIX_VER_STR
+      VALUE "InternalName", "nodrix"
+      VALUE "OriginalFilename", "nodrix.exe"
+      VALUE "ProductName", "Nodrix"
+      VALUE "ProductVersion", NODRIX_VER_STR
+      VALUE "LegalCopyright", "Licensed MIT OR Apache-2.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END

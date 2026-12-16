@@ -1,0 +1,13 @@
+[package]
+name = "nodrix-bench"
+description = "Headless Nodrix geometry benchmarks (no UI, no GPU)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-memory = { workspace = true }
+nodrix-geometry = { workspace = true }
+nodrix-operations = { workspace = true }

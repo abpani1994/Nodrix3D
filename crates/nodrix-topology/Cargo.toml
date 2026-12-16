@@ -1,0 +1,11 @@
+[package]
+name = "nodrix-topology"
+description = "Compact index-based half-edge topology with implicit twins."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+thiserror = { workspace = true }

@@ -1,0 +1,17 @@
+[package]
+name = "nodrix-renderer"
+description = "Nodrix wgpu renderer: GPU mesh cache, solid/wire/selection/grid pipelines, offscreen viewport."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-geometry = { workspace = true }
+bytemuck = { workspace = true }
+# wgpu is taken from eframe's re-export so versions can never diverge.
+eframe = { workspace = true }
+# Blocks on adapter/device creation for the windowless renderer (already
+# in the build through eframe's wgpu backend).
+pollster = "1"

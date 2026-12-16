@@ -1,0 +1,12 @@
+[package]
+name = "nodrix-scene"
+description = "Nodrix scene system: objects, hierarchy, shared copy-on-write geometry, undoable commands."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-geometry = { workspace = true }
+nodrix-operations = { workspace = true }

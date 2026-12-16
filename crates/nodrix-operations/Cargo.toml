@@ -1,0 +1,13 @@
+[package]
+name = "nodrix-operations"
+description = "Polygon modelling operations: selection, transform, extrude, inset, merge, delete, subdivide, picking."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nodrix-core = { workspace = true }
+nodrix-topology = { workspace = true }
+nodrix-geometry = { workspace = true }
+thiserror = { workspace = true }

@@ -1,0 +1,10 @@
+[package]
+name = "nodrix-memory"
+description = "Nodrix memory system: counting allocator, process memory, profiles, scratch pools, telemetry."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+memory-stats = { workspace = true }
