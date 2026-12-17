@@ -9,6 +9,18 @@ Version 0.1, for Windows. Free and open source.
 
 ![Nodrix with a low-poly desk scene in Material Preview: the Budget card shows 2.0k triangles and a 91.5 KB GLB, and MCP is on](docs/images/nodrix.png)
 
+More models made in Nodrix from its basic shapes, shown in its own renderer:
+
+![A low-poly penguin, explorer and frog, each on a round stand](docs/images/characters.png)
+
+*Characters: 9.8k triangles, a 255 KB GLB.*
+
+| Headphones | Perfume bottle |
+| --- | --- |
+| ![Matte black over-ear headphones with a padded band, sliders and thick oval ear cushions](docs/images/headphones.png) | ![A wine-red perfume bottle with chamfered glass, a gold collar and a cut-gem stopper](docs/images/perfume.png) |
+
+*Headphones and perfume bottle together: 19.2k triangles, a 469 KB GLB.*
+
 ## Why Nodrix
 
 Nodrix is not trying to be a do-everything 3D suite. It focuses on making simple models quickly
